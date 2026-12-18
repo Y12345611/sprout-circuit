@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf1e6">
+  <title>Sprout Circuit — a cozy water puzzle</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="engine.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead"><div class="brand"><span class="brand-icon" aria-hidden="true">✿</span><span>Sprout <strong>Circuit</strong></span></div><button id="sound" class="quiet" aria-pressed="false">Sound off</button></header>
+    <section class="hero">
+      <div class="pitch"><h1>Make the garden bloom.</h1><p>Turn the pipes and guide water to every thirsty flower.</p><div class="legend"><span><i class="dot wet-dot"></i> Flowing water</span><span><i class="dot leak-dot"></i> Open leak</span></div></div>
+      <img src="greenhouse.png" alt="Illustration of a lush miniature greenhouse" width="1254" height="1254">
+    </section>
+    <section class="game-panel" aria-labelledby="level-title">
+      <div class="game-head"><div><div class="eyebrow" id="level-number"></div><h2 id="level-title"></h2></div><nav id="levels" class="levels" aria-label="Choose level"></nav></div>
+      <div class="stats"><div><small>Flowers</small><strong id="flowers">0 / 0</strong></div><div><small>Moves</small><strong id="moves">0</strong></div><div><small>Open leaks</small><strong id="leaks">0</strong></div></div>
+      <div id="board" class="board" role="group" aria-label="Rotatable water pipe puzzle"></div>
+      <p id="feedback" class="feedback" aria-live="polite">Tap a pipe to turn it clockwise.</p>
+      <div class="actions"><button id="undo">Undo</button><button id="reset">Restart</button><button id="hint">Hint</button><button id="next" class="primary" hidden>Next garden →</button></div>
+      <p class="hint-text">Tap or click a pipe to rotate. With the keyboard, Tab to a pipe and press Enter or Space.</p>
+    </section>
+    <footer><span>Original browser puzzle · Playtest prototype</span><button id="export" class="text-btn">Export playtest log</button></footer>
+  </main>
+</body>
+</html>
